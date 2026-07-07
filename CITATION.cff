@@ -1,0 +1,44 @@
+cff-version: 1.2.0
+message: If you use this software, please cite it as below.
+title: AlkOx and FLF pulping analysis toolkit
+repository-code: https://github.com/pononik/AlkOx-and-FLF-pulping
+repository-artifact: https://doi.org/10.5281/zenodo.21239075
+license: Unlicense
+authors:
+  - family-names: Ponomarev
+    given-names: Nikolai P.
+  - family-names: Bangalore Ashok
+    given-names: Rahul Prasad
+  - family-names: Sirviö
+    given-names: Jari
+  - family-names: Dessbesell
+    given-names: Luana
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.21239075
+  - type: url
+    value: https://doi.org/10.5281/zenodo.21239075
+keywords:
+  - alkox
+  - fibre-liberation-first
+  - pulping
+  - techno-economic-assessment
+  - life-cycle-assessment
+  - monte-carlo
+  - sensitivity-analysis
+  - process-engineering
+
+preferred-citation:
+  type: software
+  title: Alkaline Oxidation and Fibre Liberation First Pulping Concepts: Techno-Economic and Life Cycle Assessments
+  authors:
+    - family-names: Ponomarev
+      given-names: Nikolai P.
+    - family-names: Bangalore Ashok
+      given-names: Rahul Prasad
+    - family-names: Sirviö
+      given-names: Jari
+    - family-names: Dessbesell
+      given-names: Luana
+  doi: 10.5281/zenodo.21239075
+  url: https://doi.org/10.5281/zenodo.21239075
